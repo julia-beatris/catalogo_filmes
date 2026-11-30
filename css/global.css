@@ -1,0 +1,25 @@
+@import url(./reset.css);
+
+
+body{
+
+    width: 100vw;
+    
+}
+
+.header{
+
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    justify-content: center;
+    
+}
+
+.header_conteudo{
+
+    background-color: rgb(170, 214, 252);
+    border-radius: 15px;
+    height: 15vh;
+    
+    
+}
