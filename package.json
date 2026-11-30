@@ -1,0 +1,26 @@
+{
+  "name": "catalogo_filmes",
+  "version": "1.0.0",
+  "description": "É um catálogo de filmes feito para estudar a estruturação de dados, tabelas, html semântico e acessivel, e a estruturação BEM. Projeto feito em conjunto com o professor. ",
+  "keywords": [
+    "html",
+    "css",
+    "semântico",
+    "tabelas"
+  ],
+  "homepage": "https://github.com/julia-beatris/catalogo_filmes#readme",
+  "bugs": {
+    "url": "https://github.com/julia-beatris/catalogo_filmes/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/julia-beatris/catalogo_filmes.git"
+  },
+  "license": "ISC",
+  "author": "julia beatris",
+  "type": "commonjs",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
