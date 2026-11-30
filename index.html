@@ -1,29 +1,105 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="É um catálogo de filmes feito para estudar a estruturação de dados, tabelas, html semântico e acessivel, e a estruturação BEM. Projeto feito em conjunto com o professor. ">
+    <meta name="description"
+        content="É um catálogo de filmes feito para estudar a estruturação de dados, tabelas, html semântico e acessivel, e a estruturação BEM. Projeto feito em conjunto com o professor. ">
 
     <title>Catálogo de filmes indicados ao Oscar</title>
 
     <link rel="stylesheet" href="./css/global.css">
 </head>
+
 <body>
-    
+
     <!-- Cabeçalho -->
-    <header>
+    <header class="header">
+
+        <section class="header_conteudo">
+            <h1>Catálogo de Filmes Indicados ao Oscar 2026</h1>
+            <p>Sinopses, Trailers e informações dos filmes que foram indicados ao Oscar em 2026</p>
+        </section>
 
     </header>
 
     <!-- Conteúdo principal -->
-    <main>
+    <main class="">
 
+        <section>
+            <h2>Filmes Indicados ao oscar 2026</h2>
+            <p>Confira alguns dos filmes que disputaram o Oscar em março de 2026</p>
+        </section>
+
+        <section>
+            <table>
+                <!-- Descrição da tabela para leitores de tela -->
+                <caption>Tabela de sinopses e informações cinematográficas</caption>
+
+                <!-- Cabeçalho da tabela -->
+                <thead>
+                    <tr>
+                        <th scope="col" rowspan="2">Cartaz</th>
+                        <th scope="col" rowspan="2">Filme/Sinopse</th>
+                        <th scope="col" rowspan="2">Trailer</th>
+                        <th scope="col" rowspan="2">Atores principais</th>
+                        <th scope="col" rowspan="2">Lançamento</th>
+                        <th scope="col" rowspan="2">Periodo em cartaz</th>
+                        <th scope="col" rowspan="2">Narração</th>
+                    </tr>
+                </thead>
+
+                <!-- Corpo da tabela -->
+                <tbody>
+
+                    <!-- Linha do primeiro Filme  -->
+                    <tr>
+                        <td><img src="./src/img/cartaz_leodicaprio.jpg" alt=""></td>
+                        <td>Uma Batalha Após a Outra
+
+                        Dirigido por Paul Thomas Anderson, o longa acompanha Bob Ferguson (Leonardo DiCaprio), um ex-revolucionário que vive isolado até ser forçado a abandonar a aposentadoria. Quando sua filha é sequestrada e ambos passam a ser perseguidos por um oficial militar corrupto e implacável (Sean Penn) ligado ao seu passado de 16 anos atrás, Bob precisa reunir antigos companheiros do grupo rebelde French 75 para resgatá-la.
+                        </td>
+                        <td><iframe width="560" height="315" src="https://www.youtube.com/embed/_y9W___Qgp4?si=Ooty1c83i5kA7l2H" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
+                        <td>Leonardo DiCaprio, Sean Penn, Benicio del Toro, Regina Hall, Teyana Taylor, Alana Haim e Chase Infiniti</td>
+                        <td>25 de setembro de 2025</td>
+                        <td>Encerrado nos cinemas (ficou em cartaz no fim de 2025, com reexibições pontuais na temporada do Oscar). Disponível na HBO Max e aluguel digital.</td>
+                        <td></td>
+                    </tr>
+
+
+                    <!-- Linha do segundo filme -->
+                    <tr>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+
+                    <!-- Linha do terceiro filme -->
+                    <tr>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                </tbody>
+            </table>
+
+
+        </section>
     </main>
 
     <!-- Rodapé -->
-    <footer>
+    <footer class="">
 
     </footer>
 </body>
+
 </html>
