@@ -1,25 +1,55 @@
 @import url(./reset.css);
 
 
-body{
-
-    width: 100vw;
-    
-}
-
-.header{
-
+/* CABEÇALHO */
+.header {
+    background: linear-gradient(135deg, #12192c 0%, #1e293b 100%);
+    color: #ffffff;
+    padding: 2.5rem 1.5rem;
     text-align: center;
-    font-family: Arial, Helvetica, sans-serif;
-    justify-content: center;
-    
+    border-bottom: 4px solid #d4af37; 
+    font-family: Georgia, 'Times New Roman', Times, serif;
 }
 
-.header_conteudo{
-
-    background-color: rgb(170, 214, 252);
-    border-radius: 15px;
-    height: 15vh;
-    
-    
+.header__conteudo {
+    max-width: 1200px;
+    margin: 0 auto;
 }
+
+.header__titulo {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    color: #f8fafc;
+}
+
+.header__subtitulo {
+    font-size: 1rem;
+    color: #cbd5e1;
+    font-weight: 400;
+}
+
+/* PARTE PRINCIPAL */
+
+.main {
+    max-width: 1320px;
+    margin: 2.5rem auto;
+    padding: 0 1.5rem;
+}
+
+.intro {
+    margin-bottom: 1.5rem;
+}
+
+.intro__titulo {
+    font-size: 1.5rem;
+    color: #0f172a;
+    margin-bottom: 0.25rem;
+}
+
+.intro__texto {
+    font-size: 0.95rem;
+    color: #64748b;
+}
+
+/* FORMATAÇÃO TABELAS (PARTE PRINCIPAL */
