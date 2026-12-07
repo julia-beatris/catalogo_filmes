@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
-        content="É um catálogo de filmes feito para estudar a estruturação de dados, tabelas, html semântico e acessivel, e a estruturação BEM. Projeto feito em conjunto com o professor. ">
+        content="É um catálogo de filmes feito para estudar a estruturação de dados, tabelas, html semântico e acessivel, e a estruturação BEM. Projeto feito em conjunto com o professor.">
 
     <title>Catálogo de filmes indicados ao Oscar</title>
 
@@ -16,90 +16,205 @@
 
     <!-- Cabeçalho -->
     <header class="header">
-
-        <section class="header_conteudo">
-            <h1>Catálogo de Filmes Indicados ao Oscar 2026</h1>
-            <p>Sinopses, Trailers e informações dos filmes que foram indicados ao Oscar em 2026</p>
+        <section class="header__conteudo">
+            <h1 class="header__titulo">Catálogo de Filmes Indicados ao Oscar 2026</h1>
+            <p class="header__subtitulo">Sinopses, Trailers e informações dos filmes que foram indicados ao Oscar em
+                2026</p>
         </section>
-
     </header>
 
     <!-- Conteúdo principal -->
-    <main class="">
+    <main class="main">
 
-        <section>
-            <h2>Filmes Indicados ao oscar 2026</h2>
-            <p>Confira alguns dos filmes que disputaram o Oscar em março de 2026</p>
+        <section class="intro">
+            <h2 class="intro__titulo">Filmes Indicados ao Oscar 2026</h2>
+            <p class="intro__texto">Confira alguns dos filmes que disputaram o Oscar em março de 2026</p>
         </section>
 
-        <section>
-            <table>
-                <!-- Descrição da tabela para leitores de tela -->
-                <caption>Tabela de sinopses e informações cinematográficas</caption>
+        <!-- Primeira Tabela: Indicados ao Oscar -->
+        <section class="catalogo">
+            <table class="catalogo__tabela">
+                <caption class="catalogo__legenda">Tabela de sinopses e informações cinematográficas</caption>
 
-                <!-- Cabeçalho da tabela -->
                 <thead>
                     <tr>
-                        <th scope="col" rowspan="2">Cartaz</th>
-                        <th scope="col" rowspan="2">Filme/Sinopse</th>
-                        <th scope="col" rowspan="2">Trailer</th>
-                        <th scope="col" rowspan="2">Atores principais</th>
-                        <th scope="col" rowspan="2">Lançamento</th>
-                        <th scope="col" rowspan="2">Periodo em cartaz</th>
-                        <th scope="col" rowspan="2">Narração</th>
+                        <th class="catalogo__cabecalho" scope="col">Cartaz</th>
+                        <th class="catalogo__cabecalho" scope="col">Filme/Sinopse</th>
+                        <th class="catalogo__cabecalho" scope="col">Trailer</th>
+                        <th class="catalogo__cabecalho" scope="col">Atores principais</th>
+                        <th class="catalogo__cabecalho" scope="col">Lançamento</th>
+                        <th class="catalogo__cabecalho" scope="col">Período em cartaz</th>
+                        <th class="catalogo__cabecalho" scope="col">Narração</th>
                     </tr>
                 </thead>
 
-                <!-- Corpo da tabela -->
                 <tbody>
-
-                    <!-- Linha do primeiro Filme  -->
+                    <!-- Linha do primeiro Filme -->
                     <tr>
-                        <td><img src="./src/img/cartaz_leodicaprio.jpg" alt=""></td>
-                        <td>Uma Batalha Após a Outra
-
-                        Dirigido por Paul Thomas Anderson, o longa acompanha Bob Ferguson (Leonardo DiCaprio), um ex-revolucionário que vive isolado até ser forçado a abandonar a aposentadoria. Quando sua filha é sequestrada e ambos passam a ser perseguidos por um oficial militar corrupto e implacável (Sean Penn) ligado ao seu passado de 16 anos atrás, Bob precisa reunir antigos companheiros do grupo rebelde French 75 para resgatá-la.
+                        <td class="catalogo__celula">
+                            <img class="catalogo__cartaz" src="./src/img/uma_batalha_apos_a_outra.webp"
+                                alt="Cartaz do filme Uma Batalha Após a Outra">
                         </td>
-                        <td><iframe width="560" height="315" src="https://www.youtube.com/embed/_y9W___Qgp4?si=Ooty1c83i5kA7l2H" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
-                        <td>Leonardo DiCaprio, Sean Penn, Benicio del Toro, Regina Hall, Teyana Taylor, Alana Haim e Chase Infiniti</td>
-                        <td>25 de setembro de 2025</td>
-                        <td>Encerrado nos cinemas (ficou em cartaz no fim de 2025, com reexibições pontuais na temporada do Oscar). Disponível na HBO Max e aluguel digital.</td>
-                        <td></td>
+                        <td class="catalogo__celula catalogo__celula--sinopse">
+                            <h3 class="catalogo__filme-titulo">Uma Batalha Após a Outra</h3>
+                            <p class="catalogo__filme-sinopse">Dirigido por Paul Thomas Anderson, o longa acompanha Bob
+                                Ferguson (Leonardo DiCaprio), um ex-revolucionário que vive isolado até ser forçado a
+                                abandonar a aposentadoria. Quando sua filha é sequestrada e ambos passam a ser
+                                perseguidos por um oficial militar corrupto e implacável (Sean Penn) ligado ao seu
+                                passado de 16 anos atrás, Bob precisa reunir antigos companheiros do grupo rebelde
+                                French 75 para resgatá-la.</p>
+                        </td>
+                        <td class="catalogo__celula">
+                            <iframe class="catalogo__trailer" width="560" height="315"
+                                src="https://www.youtube.com/embed/5EXFXUKy63Y?si=DoRE3E_213OYIWW0"
+                                title="Trailer de Uma Batalha Após a Outra" frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </td>
+                        <td class="catalogo__celula">Leonardo DiCaprio, Sean Penn, Benicio del Toro, Regina Hall, Teyana
+                            Taylor, Alana Haim e Chase Infiniti</td>
+                        <td class="catalogo__celula">25 de setembro de 2025</td>
+                        <td class="catalogo__celula">Encerrado nos cinemas (ficou em cartaz no fim de 2025, com
+                            reexibições pontuais na temporada do Oscar). Disponível na HBO Max e aluguel digital.</td>
+                        <td class="catalogo__celula">
+                            <audio class="catalogo__audio" src="./src/audios/filme01_leodicaprio.mp3" controls></audio>
+                        </td>
                     </tr>
-
 
                     <!-- Linha do segundo filme -->
                     <tr>
-                        <td></td>
-                        <td></td>
-                        <td></td>
-                        <td></td>
-                        <td></td>
-                        <td></td>
-                        <td></td>
+                        <td class="catalogo__celula">
+                            <img class="catalogo__cartaz" src="./src/img/pecadores_.webp"
+                                alt="Cartaz do filme Pecadores">
+                        </td>
+                        <td class="catalogo__celula catalogo__celula--sinopse">
+                            <h3 class="catalogo__filme-titulo">Pecadores</h3>
+                            <p class="catalogo__filme-sinopse">Ambientado no sul dos Estados Unidos na década de 1930 e
+                                dirigido por Ryan Coogler, o filme segue os irmãos gêmeos Smoke e Stack (ambos
+                                interpretados por Michael B. Jordan). Tentando deixar para trás uma vida conturbada,
+                                eles retornam à sua cidade natal para recomeçar, mas descobrem que um mal sobrenatural
+                                ainda maior — ligado a vampiros, traumas históricos e lendas locais — aguarda por eles e
+                                pela comunidade.</p>
+                        </td>
+                        <td class="catalogo__celula">
+                            <iframe class="catalogo__trailer" width="560" height="315"
+                                src="https://www.youtube.com/embed/e9kwQahD8YY?si=krD3jqqo3Bpx0V-y"
+                                title="Trailer de Pecadores" frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </td>
+                        <td class="catalogo__celula">Michael B. Jordan, Hailee Steinfeld, Jack O'Connell, Wunmi Mosaku,
+                            Jayme Lawson, Omar Benson Miller e Delroy Lindo</td>
+                        <td class="catalogo__celula">17 de abril de 2025</td>
+                        <td class="catalogo__celula">Encerrado nos cinemas (ficou em cartaz entre abril e julho de 2025,
+                            com reexibições pontuais no Halloween de 2025 e na temporada do Oscar no início de 2026).
+                            Disponível na HBO Max, Netflix e aluguel digital.</td>
+                        <td class="catalogo__celula">
+                            <audio class="catalogo__audio" src="./src/audios/filme02_bjordan.mp3" controls></audio>
+                        </td>
                     </tr>
 
                     <!-- Linha do terceiro filme -->
                     <tr>
-                        <td></td>
-                        <td></td>
-                        <td></td>
-                        <td></td>
-                        <td></td>
-                        <td></td>
-                        <td></td>
+                        <td class="catalogo__celula">
+                            <img class="catalogo__cartaz" src="./src/img/agente_secreto.webp"
+                                alt="Cartaz do filme O Agente Secreto">
+                        </td>
+                        <td class="catalogo__celula catalogo__celula--sinopse">
+                            <h3 class="catalogo__filme-titulo">O Agente Secreto</h3>
+                            <p class="catalogo__filme-sinopse">Dirigido por Kleber Mendonça Filho e ambientado no Recife
+                                em 1977, durante a ditadura militar brasileira, o thriller acompanha Marcelo (Wagner
+                                Moura), um ex-professor universitário especialista em tecnologia que foge de um passado
+                                misterioso. Ele viaja à capital pernambucana em pleno Carnaval para reencontrar o filho
+                                pequeno e tentar deixar o país, mas descobre que está sendo vigiado por vizinhos e
+                                perseguido por assassinos de aluguel contratados por um agente corrupto, precisando
+                                contar com uma rede clandestina de resistência para sobreviver.</p>
+                        </td>
+                        <td class="catalogo__celula">
+                            <iframe class="catalogo__trailer" width="560" height="315"
+                                src="https://www.youtube.com/embed/g0GB20yE9JY?si=QzkqruBwrThVNGMJ"
+                                title="Trailer de O Agente Secreto" frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </td>
+                        <td class="catalogo__celula">Wagner Moura, Maria Fernanda Cândido, Gabriel Leone, Alice
+                            Carvalho, Thomás Aquino, Hermila Guedes, Udo Kier e Tânia Maria</td>
+                        <td class="catalogo__celula">6 de novembro de 2025</td>
+                        <td class="catalogo__celula">Encerrado nos cinemas (ficou em cartaz continuamente entre novembro
+                            de 2025 e março de 2026, impulsionado pelas vitórias no Globo de Ouro e pela temporada do
+                            Oscar). Disponível na Netflix e para aluguel digital.</td>
+                        <td class="catalogo__celula">
+                            <audio class="catalogo__audio" src="./src/audios/filme03_wagner.mp3" controls></audio>
+                        </td>
                     </tr>
                 </tbody>
             </table>
-
-
         </section>
+
+        <!-- Segunda Tabela: Grande Lançamento (usando modificador --destaque) -->
+        <section class="catalogo catalogo--destaque">
+            <table class="catalogo__tabela">
+                <caption class="catalogo__legenda">Sinopse e ficha técnica: o grande lançamento que vai marcar 2026
+                </caption>
+
+                <thead>
+                    <tr>
+                        <th class="catalogo__cabecalho" scope="col">Cartaz</th>
+                        <th class="catalogo__cabecalho" scope="col">Filme/Sinopse</th>
+                        <th class="catalogo__cabecalho" scope="col">Trailer</th>
+                        <th class="catalogo__cabecalho" scope="col">Atores principais</th>
+                        <th class="catalogo__cabecalho" scope="col">Lançamento</th>
+                        <th class="catalogo__cabecalho" scope="col">Período em cartaz</th>
+                        <th class="catalogo__cabecalho" scope="col">Narração</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td class="catalogo__celula">
+                            <img class="catalogo__cartaz" src="./src/img/vingadores_.webp"
+                                alt="Cartaz do filme Vingadores: Doutor Destino">
+                        </td>
+                        <td class="catalogo__celula catalogo__celula--sinopse">
+                            <h3 class="catalogo__filme-titulo">Vingadores: Doutor Destino</h3>
+                            <p class="catalogo__filme-sinopse">Dirigido pelos irmãos Anthony e Joe Russo, o filme coloca
+                                heróis de três realidades distintas — incluindo os Vingadores, os Novos Vingadores, o
+                                Quarteto Fantástico, os X-Men e os guerreiros de Wakanda — em uma rota de colisão diante
+                                do colapso do multiverso. Eles precisam unir forças para deter Victor von Doom, o Doutor
+                                Destino (interpretado por Robert Downey Jr.), um mestre da ciência avançada e da magia
+                                que ameaça conquistar e destruir toda a existência.</p>
+                        </td>
+                        <td class="catalogo__celula">
+                            <iframe class="catalogo__trailer" width="560" height="315"
+                                src="https://www.youtube.com/embed/OCvR-nay2K0?si=byWi74ahD0FzcMIq"
+                                title="Trailer de Vingadores: Doutor Destino" frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </td>
+                        <td class="catalogo__celula">Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal,
+                            Vanessa Kirby, Joseph Quinn, Ebon Moss-Bachrach, Florence Pugh, Anthony Mackie, Sebastian
+                            Stan, Paul Rudd, Tom Hiddleston, Letitia Wright, Simu Liu, Patrick Stewart, Ian McKellen,
+                            James Marsden e Channing Tatum</td>
+                        <td class="catalogo__celula">16 de dezembro de 2026 (antecipado do dia 17)</td>
+                        <td class="catalogo__celula">Ainda não estreou nos cinemas (estreia em 16 de dezembro de 2026 no
+                            Brasil, com previsão de ficar em cartaz por cerca de 2 a 3 meses, até o início de 2027).
+                            Ainda não está disponível no streaming ou aluguel digital (chegará futuramente ao Disney+).
+                        </td>
+                        <td class="catalogo__celula">
+                            <audio class="catalogo__audio" src="./src/audios/filme04_doutor.mp3" controls></audio>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
     </main>
 
     <!-- Rodapé -->
-    <footer class="">
-
+    <footer class="footer">
+        <p class="footer__texto">Projeto acadêmico — Catálogo de Filmes 2026</p>
     </footer>
+
 </body>
 
 </html>
