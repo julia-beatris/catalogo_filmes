@@ -50,6 +50,132 @@
 .intro__texto {
     font-size: 0.95rem;
     color: #64748b;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 /* FORMATAÇÃO TABELAS (PARTE PRINCIPAL */
+
+.catalogo {
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    border: 1px solid #e2e8f0;
+    padding: 1.5rem;
+    margin-bottom: 3rem;
+    overflow-x: auto; 
+}
+
+/*(Lançamento 2026) */
+.catalogo--destaque {
+    border: 2px solid #d4af37;
+    background-color: #fffdf7;
+}
+
+.catalogo__tabela {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    min-width: 1050px; 
+}
+
+.catalogo__legenda {
+    text-align: left;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 1rem;
+    padding-left: 0.25rem;
+}
+
+/* Cabeçalho da Tabela  */
+.catalogo__cabecalho {
+    background-color: #1e293b;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 0.9rem;
+    padding: 1rem 0.75rem;
+    text-align: center;
+    white-space: nowrap;
+}
+
+
+/* tabela destaque */
+.catalogo--destaque .catalogo__cabecalho {
+    background-color: #2c2411;
+    color: #f3e5ab;
+}
+
+
+.catalogo__celula {
+    padding: 1.25rem 0.85rem;
+    border-bottom: 1px solid #e2e8f0;
+    vertical-align: middle;
+    font-size: 0.88rem;
+    color: #475569;
+    text-align: center;
+}
+
+/* efeito do mouse */
+.catalogo__tabela tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+
+.catalogo__celula--sinopse {
+    text-align: left;
+    min-width: 280px;
+    max-width: 340px;
+    vertical-align: top;
+}
+
+.catalogo__filme-titulo {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 0.5rem;
+}
+
+.catalogo__filme-sinopse {
+    font-size: 0.86rem;
+    color: #475569;
+    line-height: 1.5;
+}
+
+/* midias */
+.catalogo__cartaz {
+    width: 115px;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 6px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+    display: block;
+    margin: 0 auto;
+}
+
+.catalogo__trailer {
+    width: 240px;
+    height: 135px;
+    border-radius: 8px;
+    border: none;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+.catalogo__audio {
+    width: 185px;
+    height: 36px;
+}
+
+/* RODAPÉ */
+
+.footer {
+    background-color: #12192c;
+    color: #94a3b8;
+    text-align: center;
+    padding: 1.5rem;
+    font-size: 0.85rem;
+    margin-top: 3rem;
+}
+
+.footer__texto {
+    margin: 0;
+}
