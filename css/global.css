@@ -1,14 +1,23 @@
 @import url(./reset.css);
+@import url(./design-system.css);
 
+
+/* CONFIGURAÇÕES GERAIS */
+body {
+    background-color: var(--color-bg-page);
+    font-family: var(--font-body);
+    color: var(--color-text-body);
+    line-height: 1.6;
+}
 
 /* CABEÇALHO */
 .header {
-    background: linear-gradient(135deg, #12192c 0%, #1e293b 100%);
-    color: #ffffff;
-    padding: 2.5rem 1.5rem;
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+    color: var(--color-text-white);
+    padding: var(--space-xl) var(--space-lg);
     text-align: center;
-    border-bottom: 4px solid #d4af37; 
-    font-family: Georgia, 'Times New Roman', Times, serif;
+    border-bottom: 4px solid var(--color-gold);
+    font-family: var(--font-display);
 }
 
 .header__conteudo {
@@ -20,77 +29,76 @@
     font-size: 2rem;
     font-weight: 700;
     margin-bottom: 0.5rem;
-    color: #f8fafc;
+    color: var(--color-bg-hover);
 }
 
 .header__subtitulo {
     font-size: 1rem;
-    color: #cbd5e1;
+    color: var(--color-text-white-muted);
     font-weight: 400;
 }
 
 /* PARTE PRINCIPAL */
-
 .main {
     max-width: 1320px;
-    margin: 2.5rem auto;
-    padding: 0 1.5rem;
+    margin: var(--space-xl) auto;
+    padding: 0 var(--space-lg);
 }
 
 .intro {
-    margin-bottom: 1.5rem;
+    margin-bottom: var(--space-lg);
 }
 
 .intro__titulo {
     font-size: 1.5rem;
-    color: #0f172a;
-    margin-bottom: 0.25rem;
+    color: var(--color-text-heading);
+    margin-bottom: var(--space-xs);
+    font-family: var(--font-display);
 }
 
 .intro__texto {
     font-size: 0.95rem;
-    color: #64748b;
-    font-family: Arial, Helvetica, sans-serif;
+    color: var(--color-text-muted);
+    font-family: var(--font-body);
 }
 
-/* FORMATAÇÃO TABELAS (PARTE PRINCIPAL */
-
+/* FORMATAÇÃO TABELAS (PARTE PRINCIPAL) */
 .catalogo {
-    background-color: #ffffff;
-    border-radius: 10px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
-    border: 1px solid #e2e8f0;
-    padding: 1.5rem;
-    margin-bottom: 3rem;
-    overflow-x: auto; 
+    background-color: var(--color-bg-surface);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-card);
+    border: 1px solid var(--color-border);
+    padding: var(--space-lg);
+    margin-bottom: var(--space-2xl);
+    overflow-x: auto;
 }
 
-/*(Lançamento 2026) */
+/* (Lançamento 2026) */
 .catalogo--destaque {
-    border: 2px solid #d4af37;
-    background-color: #fffdf7;
+    border: 2px solid var(--color-gold);
+    background-color: var(--color-gold-bg);
 }
 
 .catalogo__tabela {
     width: 100%;
     border-collapse: collapse;
     text-align: left;
-    min-width: 1050px; 
+    min-width: 1050px;
 }
 
 .catalogo__legenda {
     text-align: left;
     font-size: 1.05rem;
     font-weight: 700;
-    color: #1e293b;
+    color: var(--color-secondary);
     margin-bottom: 1rem;
-    padding-left: 0.25rem;
+    padding-left: var(--space-xs);
 }
 
-/* Cabeçalho da Tabela  */
+/* Cabeçalho da Tabela */
 .catalogo__cabecalho {
-    background-color: #1e293b;
-    color: #ffffff;
+    background-color: var(--color-secondary);
+    color: var(--color-text-white);
     font-weight: 600;
     font-size: 0.9rem;
     padding: 1rem 0.75rem;
@@ -98,28 +106,37 @@
     white-space: nowrap;
 }
 
-
-/* tabela destaque */
-.catalogo--destaque .catalogo__cabecalho {
-    background-color: #2c2411;
-    color: #f3e5ab;
+.catalogo__cabecalho:first-child {
+    border-top-left-radius: var(--radius-md);
 }
 
+.catalogo__cabecalho:last-child {
+    border-top-right-radius: var(--radius-md);
+}
+
+/* Tabela destaque */
+.catalogo--destaque .catalogo__cabecalho {
+    background-color: var(--color-gold-dark);
+    color: var(--color-gold-light);
+}
 
 .catalogo__celula {
-    padding: 1.25rem 0.85rem;
-    border-bottom: 1px solid #e2e8f0;
+    padding: var(--space-md) var(--space-sm);
+    border-bottom: 1px solid var(--color-border);
     vertical-align: middle;
     font-size: 0.88rem;
-    color: #475569;
+    color: var(--color-text-body);
     text-align: center;
 }
 
-/* efeito do mouse */
+/* Efeito do mouse */
 .catalogo__tabela tbody tr:hover {
-    background-color: #f8fafc;
+    background-color: var(--color-bg-hover);
 }
 
+.catalogo__tabela tbody tr:last-child .catalogo__celula {
+    border-bottom: none;
+}
 
 .catalogo__celula--sinopse {
     text-align: left;
@@ -131,23 +148,23 @@
 .catalogo__filme-titulo {
     font-size: 1.05rem;
     font-weight: 700;
-    color: #0f172a;
+    color: var(--color-text-heading);
     margin-bottom: 0.5rem;
 }
 
 .catalogo__filme-sinopse {
     font-size: 0.86rem;
-    color: #475569;
+    color: var(--color-text-body);
     line-height: 1.5;
 }
 
-/* midias */
+/* Mídias */
 .catalogo__cartaz {
     width: 115px;
     height: 170px;
     object-fit: cover;
-    border-radius: 6px;
-    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+    border-radius: var(--radius-sm);
+    box-shadow: var(--shadow-media);
     display: block;
     margin: 0 auto;
 }
@@ -155,9 +172,9 @@
 .catalogo__trailer {
     width: 240px;
     height: 135px;
-    border-radius: 8px;
+    border-radius: var(--radius-md);
     border: none;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+    box-shadow: var(--shadow-media);
 }
 
 .catalogo__audio {
@@ -166,14 +183,13 @@
 }
 
 /* RODAPÉ */
-
 .footer {
-    background-color: #12192c;
-    color: #94a3b8;
+    background-color: var(--color-primary);
+    color: var(--color-text-footer);
     text-align: center;
-    padding: 1.5rem;
+    padding: var(--space-lg);
     font-size: 0.85rem;
-    margin-top: 3rem;
+    margin-top: var(--space-2xl);
 }
 
 .footer__texto {
